@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevSphere
 
 DevSphere is an AI-powered developer command center intended to bring project
@@ -165,3 +166,6 @@ Their deployment and backend configuration files are not present in this
 checkout, so no deployment commands or production-readiness claims are made
 here. Add those instructions when the corresponding source and infrastructure
 configuration are available.
+=======
+# Dev-Sphere
+>>>>>>> ca69f2a8a4ecb34f1deb33547987121f3cf72188
